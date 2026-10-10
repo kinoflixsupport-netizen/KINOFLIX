@@ -1,0 +1,6 @@
+name = "kinoflix"
+compatibility_date = "2026-10-01"
+pages_build_output_dir = "public"
+
+# Cloudflare Dashboard:
+# Bind D1 database as "DB" under Settings > Functions > D1 database bindings.
